@@ -33,51 +33,6 @@
     - me@momee.mt
   licenses:
     - Unfree
-- repo: aix_osp
-  srcname: lha
-  visiblename: lha
-  version: 1.14i
-  origversion: 1.14i-1
-  status: newest
-- repo: alpine_3_17
-  subrepo: community
-  srcname: lha
-  binname: lha-doc
-  visiblename: lha-doc
-  version: 1.14i
-  origversion: 1.14i-r4
-  status: newest
-  summary: Compression and archive utility for LH-7 format archives (documentation)
-  maintainers:
-    - rnalrd@alpinelinux.org
-  licenses:
-    - custom
-- repo: alpine_3_17
-  subrepo: community
-  srcname: lha
-  binname: lha
-  visiblename: lha
-  version: 1.14i
-  origversion: 1.14i-r4
-  status: newest
-  summary: Compression and archive utility for LH-7 format archives
-  maintainers:
-    - rnalrd@alpinelinux.org
-  licenses:
-    - custom
-- repo: alpine_3_18
-  subrepo: community
-  srcname: lha
-  binname: lha
-  visiblename: lha
-  version: 1.14i
-  origversion: 1.14i-r4
-  status: newest
-  summary: Compression and archive utility for LH-7 format archives
-  maintainers:
-    - rnalrd@alpinelinux.org
-  licenses:
-    - custom
 - repo: nix_stable_26_05
   srcname: lha
   visiblename: lha
@@ -89,136 +44,6 @@
     - me@momee.mt
   licenses:
     - Unfree
-- repo: alpine_3_18
-  subrepo: community
-  srcname: lha
-  binname: lha-doc
-  visiblename: lha-doc
-  version: 1.14i
-  origversion: 1.14i-r4
-  status: newest
-  summary: Compression and archive utility for LH-7 format archives (documentation)
-  maintainers:
-    - rnalrd@alpinelinux.org
-  licenses:
-    - custom
-- repo: alpine_3_19
-  subrepo: community
-  srcname: lha
-  binname: lha
-  visiblename: lha
-  version: 1.14i
-  origversion: 1.14i-r4
-  status: newest
-  summary: Compression and archive utility for LH-7 format archives
-  maintainers:
-    - rnalrd@alpinelinux.org
-  licenses:
-    - custom
-- repo: alpine_3_19
-  subrepo: community
-  srcname: lha
-  binname: lha-doc
-  visiblename: lha-doc
-  version: 1.14i
-  origversion: 1.14i-r4
-  status: newest
-  summary: Compression and archive utility for LH-7 format archives (documentation)
-  maintainers:
-    - rnalrd@alpinelinux.org
-  licenses:
-    - custom
-- repo: alpine_3_20
-  subrepo: community
-  srcname: lha
-  binname: lha
-  visiblename: lha
-  version: 1.14i
-  origversion: 1.14i-r4
-  status: newest
-  summary: Compression and archive utility for LH-7 format archives
-  maintainers:
-    - rnalrd@alpinelinux.org
-  licenses:
-    - custom
-- repo: alpine_3_20
-  subrepo: community
-  srcname: lha
-  binname: lha-doc
-  visiblename: lha-doc
-  version: 1.14i
-  origversion: 1.14i-r4
-  status: newest
-  summary: Compression and archive utility for LH-7 format archives (documentation)
-  maintainers:
-    - rnalrd@alpinelinux.org
-  licenses:
-    - custom
-- repo: alpine_3_21
-  subrepo: community
-  srcname: lha
-  binname: lha
-  visiblename: lha
-  version: 1.14.20211125
-  origversion: 1.14.20211125-r5
-  status: outdated
-  summary: Compression and archive utility for LH-7 format archives
-  maintainers:
-    - rnalrd@alpinelinux.org
-  licenses:
-    - custom
-- repo: alpine_3_21
-  subrepo: community
-  srcname: lha
-  binname: lha-doc
-  visiblename: lha-doc
-  version: 1.14.20211125
-  origversion: 1.14.20211125-r5
-  status: outdated
-  summary: Compression and archive utility for LH-7 format archives (documentation)
-  maintainers:
-    - rnalrd@alpinelinux.org
-  licenses:
-    - custom
-- repo: alpine_3_22
-  subrepo: community
-  srcname: lha
-  binname: lha
-  visiblename: lha
-  version: 1.14.20211125
-  origversion: 1.14.20211125-r5
-  status: outdated
-  summary: Compression and archive utility for LH-7 format archives
-  maintainers:
-    - rnalrd@alpinelinux.org
-  licenses:
-    - custom
-- repo: alpine_3_22
-  subrepo: community
-  srcname: lha
-  binname: lha-doc
-  visiblename: lha-doc
-  version: 1.14.20211125
-  origversion: 1.14.20211125-r5
-  status: outdated
-  summary: Compression and archive utility for LH-7 format archives (documentation)
-  maintainers:
-    - rnalrd@alpinelinux.org
-  licenses:
-    - custom
-- repo: alpine_3_23
-  subrepo: community
-  srcname: lha
-  binname: lha
-  visiblename: lha
-  version: 1.14.20211125
-  origversion: 1.14.20211125-r5
-  status: outdated
-  summary: Compression and archive utility for LH-7 format archives
-  maintainers:
-    - rnalrd@alpinelinux.org
-  licenses:
-    - custom
 - repo: nix_unstable
   srcname: lha
   visiblename: lha
@@ -230,154 +55,6 @@
     - fallback-mnt-nix@repology
   licenses:
     - Unfree
-- repo: alpine_3_23
-  subrepo: community
-  srcname: lha
-  binname: lha-doc
-  visiblename: lha-doc
-  version: 1.14.20211125
-  origversion: 1.14.20211125-r5
-  status: outdated
-  summary: Compression and archive utility for LH-7 format archives (documentation)
-  maintainers:
-    - rnalrd@alpinelinux.org
-  licenses:
-    - custom
-- repo: alpine_3_24
-  subrepo: community
-  srcname: lha
-  binname: lha
-  visiblename: lha
-  version: 1.14.20211125
-  origversion: 1.14.20211125-r5
-  status: outdated
-  summary: Compression and archive utility for LH-7 format archives
-  maintainers:
-    - rnalrd@alpinelinux.org
-  licenses:
-    - custom
-- repo: alpine_3_24
-  subrepo: community
-  srcname: lha
-  binname: lha-doc
-  visiblename: lha-doc
-  version: 1.14.20211125
-  origversion: 1.14.20211125-r5
-  status: outdated
-  summary: Compression and archive utility for LH-7 format archives (documentation)
-  maintainers:
-    - rnalrd@alpinelinux.org
-  licenses:
-    - custom
-- repo: alpine_edge
-  subrepo: community
-  srcname: lha
-  binname: lha
-  visiblename: lha
-  version: 1.14.20211125
-  origversion: 1.14.20211125-r5
-  status: outdated
-  summary: Compression and archive utility for LH-7 format archives
-  maintainers:
-    - rnalrd@alpinelinux.org
-  licenses:
-    - custom
-- repo: alpine_edge
-  subrepo: community
-  srcname: lha
-  binname: lha-doc
-  visiblename: lha-doc
-  version: 1.14.20211125
-  origversion: 1.14.20211125-r5
-  status: outdated
-  summary: Compression and archive utility for LH-7 format archives (documentation)
-  maintainers:
-    - rnalrd@alpinelinux.org
-  licenses:
-    - custom
-- repo: alt_p11
-  srcname: lha
-  binnames:
-    - lha
-    - lha-debuginfo
-  visiblename: lha
-  version: 1.14i
-  origversion: 2:1.14i-alt3
-  status: newest
-  summary: An archiving and compression utility for LHarc format archives
-  maintainers:
-    - inger@altlinux.ru
-  licenses:
-    - freeware
-  categories:
-    - Archiving/Compression
-- repo: altsisyphus
-  srcname: lha
-  binnames:
-    - lha
-    - lha-debuginfo
-  visiblename: lha
-  version: 1.14i
-  origversion: 2:1.14i-alt6
-  status: newest
-  summary: An archiving and compression utility for LHarc format archives
-  maintainers:
-    - andy@altlinux.org
-  licenses:
-    - FTL
-  categories:
-    - Archiving/Compression
-- repo: aur
-  srcname: lha
-  binname: lha
-  visiblename: lha
-  version: 1.14i_ac20220213
-  origversion: 1:1.14i_ac20220213-1
-  status: outdated
-  summary: A compression and archive utility for LH-7 format archives
-  maintainers:
-    - sl1pkn07@aur
-  licenses:
-    - custom:lha
-- repo: aur
-  srcname: lha-git
-  binname: lha-git
-  visiblename: lha-git
-  version: 1.14i_ac20220213.gc2fa389
-  origversion: 1.14i_ac20220213.gc2fa389-1
-  status: rolling
-  summary: Compression and archive utility for LH-7 format archives (GIT version)
-  maintainers:
-    - tuxsavvy@aur
-  licenses:
-    - LicenseRef-lha
-- repo: chocolatey
-  binname: lha
-  visiblename: Lha for Windows
-  version: "1.14"
-  origversion: null
-  status: outdated
-- repo: chromebrew
-  srcname: lha
-  visiblename: lha
-  version: 86094cb
-  origversion: null
-  status: incorrect
-  summary: LHa for UNIX is a console-based utility that uncompresses and compresses .lha packages.
-  licenses:
-    - lha
-- repo: freebsd
-  srcname: archivers/lha
-  binname: lha
-  visiblename: archivers/lha
-  version: 1.14i
-  origversion: 1.14i_11
-  status: newest
-  summary: Archive files using LZSS and Huffman compression (.lzh files)
-  maintainers:
-    - dinoex@freebsd.org
-  categories:
-    - archivers
 - repo: openbsd
   srcname: archivers/lha
   binname: lha
@@ -390,173 +67,6 @@
     - yozo@v007.vaio.ne.jp
   categories:
     - archivers
-- repo: gentoo
-  srcname: app-arch/lha
-  visiblename: app-arch/lha
-  version: 114i_p20250112
-  origversion: null
-  status: incorrect
-  summary: Utility for creating and opening lzh archives
-  maintainers:
-    - chewi@gentoo.org
-  licenses:
-    - lha
-  categories:
-    - app-arch
-- repo: gentoo
-  srcname: app-arch/lha
-  visiblename: app-arch/lha
-  version: 114i_p20260723
-  origversion: null
-  status: incorrect
-  summary: Utility for creating and opening lzh archives
-  maintainers:
-    - chewi@gentoo.org
-  licenses:
-    - lha
-  categories:
-    - app-arch
-- repo: gobolinux
-  srcname: LHA
-  visiblename: LHA
-  version: "1.17"
-  origversion: null
-  status: incorrect
-  summary: Pack Program
-  licenses:
-    - distributable, Other License(s), see package
-- repo: haikuports_master
-  srcname: app-arch/lha
-  visiblename: app-arch/lha
-  version: 1.14i.ac20211125
-  origversion: null
-  status: outdated
-  categories:
-    - app-arch
-- repo: hpux_11_31
-  subrepo: hppa_32
-  srcname: lha
-  binname: lha
-  visiblename: lha
-  version: 1.14i
-  origversion: null
-  status: newest
-- repo: hpux_11_31
-  subrepo: hppa_32
-  srcname: lha
-  binname: lha
-  visiblename: lha
-  version: 114i
-  origversion: null
-  status: incorrect
-- repo: hpux_11_31
-  subrepo: ia64_32
-  srcname: lha
-  binname: lha
-  visiblename: lha
-  version: 114i
-  origversion: null
-  status: incorrect
-- repo: hpux_11_31
-  subrepo: ia64_64
-  srcname: lha
-  binname: lha
-  visiblename: lha
-  version: 1.14i
-  origversion: null
-  status: newest
-- repo: liguros_stable
-  srcname: app-arch/lha
-  visiblename: app-arch/lha
-  version: 114i_p20250112
-  origversion: null
-  status: incorrect
-  summary: Utility for creating and opening lzh archives
-  maintainers:
-    - chewi@gentoo.org
-  licenses:
-    - lha
-  categories:
-    - app-arch
-- repo: liguros_develop
-  srcname: app-arch/lha
-  visiblename: app-arch/lha
-  version: 114i_p20260723
-  origversion: null
-  status: incorrect
-  summary: Utility for creating and opening lzh archives
-  maintainers:
-    - chewi@gentoo.org
-  licenses:
-    - lha
-  categories:
-    - app-arch
-- repo: liguros_develop
-  srcname: app-arch/lha
-  visiblename: app-arch/lha
-  version: 114i_p20250112
-  origversion: null
-  status: incorrect
-  summary: Utility for creating and opening lzh archives
-  maintainers:
-    - chewi@gentoo.org
-  licenses:
-    - lha
-  categories:
-    - app-arch
-- repo: macports
-  srcname: archivers/lha
-  binname: lha
-  visiblename: lha
-  version: "20211125"
-  origversion: null
-  status: incorrect
-  summary: Utility for creating and opening lzh archives
-  maintainers:
-    - nomaintainer@macports.org
-  licenses:
-    - Restrictive/Distributable
-  categories:
-    - archivers
-- repo: mageia_10
-  subrepo: core/release
-  srcname: lha
-  binnames:
-    - lha
-  visiblename: lha
-  version: 1.14i
-  origversion: 1:1.14i-20260101.1.mga10
-  status: newest
-  summary: An archiving and compression utility for LHarc format archives
-  licenses:
-    - Freeware-like
-  categories:
-    - Archiving/Compression
-- repo: mageia_cauldron
-  subrepo: core/release
-  srcname: lha
-  binnames:
-    - lha
-  visiblename: lha
-  version: 1.14i
-  origversion: 1:1.14i-20260723.1.mga11
-  status: newest
-  summary: An archiving and compression utility for LHarc format archives
-  licenses:
-    - Freeware-like
-  categories:
-    - Archiving/Compression
-- repo: nix_stable_24_05
-  srcname: lha
-  visiblename: lha-unstable
-  version: "2021-01-07"
-  origversion: null
-  status: incorrect
-  summary: LHa is an archiver and compressor using the LZSS and Huffman encoding compression algorithms
-  maintainers:
-    - s.vanderburg@tudelft.nl
-  licenses:
-    - Unfree
 - repo: openmandriva_6_0
   subrepo: main/release
   srcname: lha
@@ -629,22 +139,6 @@
   visiblename: lha
   version: 1.14.1~git.20230329
   origversion: 1.14.1~git.20230329-bp156.1.5
-  status: outdated
-  summary: Pack Program
-  licenses:
-    - SUSE-Public-Domain
-  categories:
-    - Unspecified
-- repo: opensuse_tumbleweed
-  subrepo: src-oss
-  srcname: lha
-  binnames:
-    - lha
-    - lha-debuginfo
-    - lha-debugsource
-  visiblename: lha
-  version: 1.14.1~git.20260723
-  origversion: 1.14.1~git.20260723-1.1
   status: outdated
   summary: Pack Program
   licenses:
@@ -815,3 +309,483 @@
     - LicenseRef-Fedora-UltraPermissive AND BSD-4-Clause
   categories:
     - Unspecified
+- repo: aix_osp
+  srcname: lha
+  visiblename: lha
+  version: 1.14i
+  origversion: 1.14i-1
+  status: newest
+- repo: alpine_3_18
+  subrepo: community
+  srcname: lha
+  binname: lha
+  visiblename: lha
+  version: 1.14i
+  origversion: 1.14i-r4
+  status: newest
+  summary: Compression and archive utility for LH-7 format archives
+  maintainers:
+    - rnalrd@alpinelinux.org
+  licenses:
+    - custom
+- repo: alpine_3_18
+  subrepo: community
+  srcname: lha
+  binname: lha-doc
+  visiblename: lha-doc
+  version: 1.14i
+  origversion: 1.14i-r4
+  status: newest
+  summary: Compression and archive utility for LH-7 format archives (documentation)
+  maintainers:
+    - rnalrd@alpinelinux.org
+  licenses:
+    - custom
+- repo: alpine_3_19
+  subrepo: community
+  srcname: lha
+  binname: lha
+  visiblename: lha
+  version: 1.14i
+  origversion: 1.14i-r4
+  status: newest
+  summary: Compression and archive utility for LH-7 format archives
+  maintainers:
+    - rnalrd@alpinelinux.org
+  licenses:
+    - custom
+- repo: alpine_3_19
+  subrepo: community
+  srcname: lha
+  binname: lha-doc
+  visiblename: lha-doc
+  version: 1.14i
+  origversion: 1.14i-r4
+  status: newest
+  summary: Compression and archive utility for LH-7 format archives (documentation)
+  maintainers:
+    - rnalrd@alpinelinux.org
+  licenses:
+    - custom
+- repo: alpine_3_20
+  subrepo: community
+  srcname: lha
+  binname: lha
+  visiblename: lha
+  version: 1.14i
+  origversion: 1.14i-r4
+  status: newest
+  summary: Compression and archive utility for LH-7 format archives
+  maintainers:
+    - rnalrd@alpinelinux.org
+  licenses:
+    - custom
+- repo: alpine_3_20
+  subrepo: community
+  srcname: lha
+  binname: lha-doc
+  visiblename: lha-doc
+  version: 1.14i
+  origversion: 1.14i-r4
+  status: newest
+  summary: Compression and archive utility for LH-7 format archives (documentation)
+  maintainers:
+    - rnalrd@alpinelinux.org
+  licenses:
+    - custom
+- repo: alpine_3_21
+  subrepo: community
+  srcname: lha
+  binname: lha
+  visiblename: lha
+  version: 1.14.20211125
+  origversion: 1.14.20211125-r5
+  status: outdated
+  summary: Compression and archive utility for LH-7 format archives
+  maintainers:
+    - rnalrd@alpinelinux.org
+  licenses:
+    - custom
+- repo: alpine_3_21
+  subrepo: community
+  srcname: lha
+  binname: lha-doc
+  visiblename: lha-doc
+  version: 1.14.20211125
+  origversion: 1.14.20211125-r5
+  status: outdated
+  summary: Compression and archive utility for LH-7 format archives (documentation)
+  maintainers:
+    - rnalrd@alpinelinux.org
+  licenses:
+    - custom
+- repo: alpine_3_22
+  subrepo: community
+  srcname: lha
+  binname: lha
+  visiblename: lha
+  version: 1.14.20211125
+  origversion: 1.14.20211125-r5
+  status: outdated
+  summary: Compression and archive utility for LH-7 format archives
+  maintainers:
+    - rnalrd@alpinelinux.org
+  licenses:
+    - custom
+- repo: alpine_3_22
+  subrepo: community
+  srcname: lha
+  binname: lha-doc
+  visiblename: lha-doc
+  version: 1.14.20211125
+  origversion: 1.14.20211125-r5
+  status: outdated
+  summary: Compression and archive utility for LH-7 format archives (documentation)
+  maintainers:
+    - rnalrd@alpinelinux.org
+  licenses:
+    - custom
+- repo: alpine_3_23
+  subrepo: community
+  srcname: lha
+  binname: lha
+  visiblename: lha
+  version: 1.14.20211125
+  origversion: 1.14.20211125-r5
+  status: outdated
+  summary: Compression and archive utility for LH-7 format archives
+  maintainers:
+    - rnalrd@alpinelinux.org
+  licenses:
+    - custom
+- repo: alpine_3_23
+  subrepo: community
+  srcname: lha
+  binname: lha-doc
+  visiblename: lha-doc
+  version: 1.14.20211125
+  origversion: 1.14.20211125-r5
+  status: outdated
+  summary: Compression and archive utility for LH-7 format archives (documentation)
+  maintainers:
+    - rnalrd@alpinelinux.org
+  licenses:
+    - custom
+- repo: alpine_3_24
+  subrepo: community
+  srcname: lha
+  binname: lha
+  visiblename: lha
+  version: 1.14.20211125
+  origversion: 1.14.20211125-r5
+  status: outdated
+  summary: Compression and archive utility for LH-7 format archives
+  maintainers:
+    - rnalrd@alpinelinux.org
+  licenses:
+    - custom
+- repo: alpine_3_24
+  subrepo: community
+  srcname: lha
+  binname: lha-doc
+  visiblename: lha-doc
+  version: 1.14.20211125
+  origversion: 1.14.20211125-r5
+  status: outdated
+  summary: Compression and archive utility for LH-7 format archives (documentation)
+  maintainers:
+    - rnalrd@alpinelinux.org
+  licenses:
+    - custom
+- repo: alpine_edge
+  subrepo: community
+  srcname: lha
+  binname: lha
+  visiblename: lha
+  version: 1.14.20211125
+  origversion: 1.14.20211125-r5
+  status: outdated
+  summary: Compression and archive utility for LH-7 format archives
+  maintainers:
+    - rnalrd@alpinelinux.org
+  licenses:
+    - custom
+- repo: alpine_edge
+  subrepo: community
+  srcname: lha
+  binname: lha-doc
+  visiblename: lha-doc
+  version: 1.14.20211125
+  origversion: 1.14.20211125-r5
+  status: outdated
+  summary: Compression and archive utility for LH-7 format archives (documentation)
+  maintainers:
+    - rnalrd@alpinelinux.org
+  licenses:
+    - custom
+- repo: alt_p11
+  srcname: lha
+  binnames:
+    - lha
+    - lha-debuginfo
+  visiblename: lha
+  version: 1.14i
+  origversion: 2:1.14i-alt3
+  status: newest
+  summary: An archiving and compression utility for LHarc format archives
+  maintainers:
+    - inger@altlinux.ru
+  licenses:
+    - freeware
+  categories:
+    - Archiving/Compression
+- repo: altsisyphus
+  srcname: lha
+  binnames:
+    - lha
+    - lha-debuginfo
+  visiblename: lha
+  version: 1.14i
+  origversion: 2:1.14i-alt6
+  status: newest
+  summary: An archiving and compression utility for LHarc format archives
+  maintainers:
+    - andy@altlinux.org
+  licenses:
+    - FTL
+  categories:
+    - Archiving/Compression
+- repo: aur
+  srcname: lha
+  binname: lha
+  visiblename: lha
+  version: 1.14i_ac20220213
+  origversion: 1:1.14i_ac20220213-1
+  status: outdated
+  summary: A compression and archive utility for LH-7 format archives
+  maintainers:
+    - sl1pkn07@aur
+  licenses:
+    - custom:lha
+- repo: aur
+  srcname: lha-git
+  binname: lha-git
+  visiblename: lha-git
+  version: 1.14i_ac20220213.gc2fa389
+  origversion: 1.14i_ac20220213.gc2fa389-1
+  status: rolling
+  summary: Compression and archive utility for LH-7 format archives (GIT version)
+  maintainers:
+    - tuxsavvy@aur
+  licenses:
+    - LicenseRef-lha
+- repo: chocolatey
+  binname: lha
+  visiblename: Lha for Windows
+  version: "1.14"
+  origversion: null
+  status: outdated
+- repo: chromebrew
+  srcname: lha
+  visiblename: lha
+  version: 86094cb
+  origversion: null
+  status: incorrect
+  summary: LHa for UNIX is a console-based utility that uncompresses and compresses .lha packages.
+  licenses:
+    - lha
+- repo: freebsd
+  srcname: archivers/lha
+  binname: lha
+  visiblename: archivers/lha
+  version: 1.14i
+  origversion: 1.14i_11
+  status: newest
+  summary: Archive files using LZSS and Huffman compression (.lzh files)
+  maintainers:
+    - dinoex@freebsd.org
+  categories:
+    - archivers
+- repo: gentoo
+  srcname: app-arch/lha
+  visiblename: app-arch/lha
+  version: 114i_p20250112
+  origversion: null
+  status: incorrect
+  summary: Utility for creating and opening lzh archives
+  maintainers:
+    - chewi@gentoo.org
+  licenses:
+    - lha
+  categories:
+    - app-arch
+- repo: gentoo
+  srcname: app-arch/lha
+  visiblename: app-arch/lha
+  version: 114i_p20260723
+  origversion: null
+  status: incorrect
+  summary: Utility for creating and opening lzh archives
+  maintainers:
+    - chewi@gentoo.org
+  licenses:
+    - lha
+  categories:
+    - app-arch
+- repo: gobolinux
+  srcname: LHA
+  visiblename: LHA
+  version: "1.17"
+  origversion: null
+  status: incorrect
+  summary: Pack Program
+  licenses:
+    - distributable, Other License(s), see package
+- repo: haikuports_master
+  srcname: app-arch/lha
+  visiblename: app-arch/lha
+  version: 1.14i.ac20211125
+  origversion: null
+  status: outdated
+  categories:
+    - app-arch
+- repo: hpux_11_31
+  subrepo: hppa_32
+  srcname: lha
+  binname: lha
+  visiblename: lha
+  version: 1.14i
+  origversion: null
+  status: newest
+- repo: hpux_11_31
+  subrepo: hppa_32
+  srcname: lha
+  binname: lha
+  visiblename: lha
+  version: 114i
+  origversion: null
+  status: incorrect
+- repo: hpux_11_31
+  subrepo: ia64_32
+  srcname: lha
+  binname: lha
+  visiblename: lha
+  version: 114i
+  origversion: null
+  status: incorrect
+- repo: hpux_11_31
+  subrepo: ia64_64
+  srcname: lha
+  binname: lha
+  visiblename: lha
+  version: 1.14i
+  origversion: null
+  status: newest
+- repo: liguros_stable
+  srcname: app-arch/lha
+  visiblename: app-arch/lha
+  version: 114i_p20250112
+  origversion: null
+  status: incorrect
+  summary: Utility for creating and opening lzh archives
+  maintainers:
+    - chewi@gentoo.org
+  licenses:
+    - lha
+  categories:
+    - app-arch
+- repo: liguros_develop
+  srcname: app-arch/lha
+  visiblename: app-arch/lha
+  version: 114i_p20260723
+  origversion: null
+  status: incorrect
+  summary: Utility for creating and opening lzh archives
+  maintainers:
+    - chewi@gentoo.org
+  licenses:
+    - lha
+  categories:
+    - app-arch
+- repo: liguros_develop
+  srcname: app-arch/lha
+  visiblename: app-arch/lha
+  version: 114i_p20250112
+  origversion: null
+  status: incorrect
+  summary: Utility for creating and opening lzh archives
+  maintainers:
+    - chewi@gentoo.org
+  licenses:
+    - lha
+  categories:
+    - app-arch
+- repo: macports
+  srcname: archivers/lha
+  binname: lha
+  visiblename: lha
+  version: "20211125"
+  origversion: null
+  status: incorrect
+  summary: Utility for creating and opening lzh archives
+  maintainers:
+    - nomaintainer@macports.org
+  licenses:
+    - Restrictive/Distributable
+  categories:
+    - archivers
+- repo: opensuse_tumbleweed
+  subrepo: src-oss
+  srcname: lha
+  binnames:
+    - lha
+    - lha-debuginfo
+    - lha-debugsource
+  visiblename: lha
+  version: 1.14.1~git.20260723
+  origversion: 1.14.1~git.20260723-1.1
+  status: outdated
+  summary: Pack Program
+  licenses:
+    - SUSE-Public-Domain
+  categories:
+    - Unspecified
+- repo: mageia_10
+  subrepo: core/release
+  srcname: lha
+  binnames:
+    - lha
+  visiblename: lha
+  version: 1.14i
+  origversion: 1:1.14i-20260101.1.mga10
+  status: newest
+  summary: An archiving and compression utility for LHarc format archives
+  licenses:
+    - Freeware-like
+  categories:
+    - Archiving/Compression
+- repo: mageia_cauldron
+  subrepo: core/release
+  srcname: lha
+  binnames:
+    - lha
+  visiblename: lha
+  version: 1.14i
+  origversion: 1:1.14i-20260723.1.mga11
+  status: newest
+  summary: An archiving and compression utility for LHarc format archives
+  licenses:
+    - Freeware-like
+  categories:
+    - Archiving/Compression
+- repo: nix_stable_24_05
+  srcname: lha
+  visiblename: lha-unstable
+  version: "2021-01-07"
+  origversion: null
+  status: incorrect
+  summary: LHa is an archiver and compressor using the LZSS and Huffman encoding compression algorithms
+  maintainers:
+    - s.vanderburg@tudelft.nl
+  licenses:
+    - Unfree
