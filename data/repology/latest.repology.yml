@@ -1,3 +1,28 @@
+- repo: gobolinux
+  srcname: LHA
+  visiblename: LHA
+  version: "1.17"
+  origversion: null
+  status: incorrect
+  summary: Pack Program
+  licenses:
+    - distributable, Other License(s), see package
+- repo: haikuports_master
+  srcname: app-arch/lha
+  visiblename: app-arch/lha
+  version: 1.14i.ac20211125
+  origversion: null
+  status: outdated
+  categories:
+    - app-arch
+- repo: hpux_11_31
+  subrepo: hppa_32
+  srcname: lha
+  binname: lha
+  visiblename: lha
+  version: 1.14i
+  origversion: null
+  status: newest
 - repo: hpux_11_31
   subrepo: hppa_32
   srcname: lha
@@ -171,6 +196,15 @@
     - rnalrd@alpinelinux.org
   licenses:
     - custom
+- repo: chromebrew
+  srcname: lha
+  visiblename: lha
+  version: 86094cb
+  origversion: null
+  status: incorrect
+  summary: LHa for UNIX is a console-based utility that uncompresses and compresses .lha packages.
+  licenses:
+    - lha
 - repo: alpine_3_23
   subrepo: community
   srcname: lha
@@ -198,6 +232,32 @@
   licenses:
     - custom
 - repo: alpine_3_24
+  subrepo: community
+  srcname: lha
+  binname: lha-doc
+  visiblename: lha-doc
+  version: 1.14.20211125
+  origversion: 1.14.20211125-r5
+  status: outdated
+  summary: Compression and archive utility for LH-7 format archives (documentation)
+  maintainers:
+    - rnalrd@alpinelinux.org
+  licenses:
+    - custom
+- repo: alpine_3_25
+  subrepo: community
+  srcname: lha
+  binname: lha
+  visiblename: lha
+  version: 1.14.20211125
+  origversion: 1.14.20211125-r5
+  status: outdated
+  summary: Compression and archive utility for LH-7 format archives
+  maintainers:
+    - rnalrd@alpinelinux.org
+  licenses:
+    - custom
+- repo: alpine_3_25
   subrepo: community
   srcname: lha
   binname: lha-doc
@@ -298,15 +358,15 @@
   version: "1.14"
   origversion: null
   status: outdated
-- repo: chromebrew
+- repo: pclinuxos
   srcname: lha
   visiblename: lha
-  version: 86094cb
-  origversion: null
-  status: incorrect
-  summary: LHa for UNIX is a console-based utility that uncompresses and compresses .lha packages.
-  licenses:
-    - lha
+  version: 1.14i
+  origversion: 1.14i-15pclos2013
+  status: newest
+  summary: An archiving and compression utility for LHarc format archives.
+  categories:
+    - Archiving/Compression
 - repo: freebsd
   srcname: archivers/lha
   binname: lha
@@ -345,31 +405,6 @@
     - lha
   categories:
     - app-arch
-- repo: gobolinux
-  srcname: LHA
-  visiblename: LHA
-  version: "1.17"
-  origversion: null
-  status: incorrect
-  summary: Pack Program
-  licenses:
-    - distributable, Other License(s), see package
-- repo: haikuports_master
-  srcname: app-arch/lha
-  visiblename: app-arch/lha
-  version: 1.14i.ac20211125
-  origversion: null
-  status: outdated
-  categories:
-    - app-arch
-- repo: hpux_11_31
-  subrepo: hppa_32
-  srcname: lha
-  binname: lha
-  visiblename: lha
-  version: 1.14i
-  origversion: null
-  status: newest
 - repo: liguros_stable
   srcname: app-arch/lha
   visiblename: app-arch/lha
@@ -636,15 +671,6 @@
     - SUSE-Public-Domain
   categories:
     - Unspecified
-- repo: pclinuxos
-  srcname: lha
-  visiblename: lha
-  version: 1.14i
-  origversion: 1.14i-15pclos2013
-  status: newest
-  summary: An archiving and compression utility for LHarc format archives.
-  categories:
-    - Archiving/Compression
 - repo: pkgsrc_2026_2
   srcname: archivers/lha
   binname: lha
@@ -780,6 +806,20 @@
   visiblename: lha
   version: 1.14i
   origversion: 1.14i-49.20230913git4f193b1.fc44
+  status: newest
+  summary: Archiving and compression utility for LHarc/lha/lzh archives
+  licenses:
+    - LicenseRef-Fedora-UltraPermissive AND BSD-4-Clause
+  categories:
+    - Unspecified
+- repo: rpmfusion_fedora_45
+  subrepo: nonfree/release
+  srcname: lha
+  binnames:
+    - lha
+  visiblename: lha
+  version: 1.14i
+  origversion: 1.14i-50.20230913git4f193b1.fc45
   status: newest
   summary: Archiving and compression utility for LHarc/lha/lzh archives
   licenses:
