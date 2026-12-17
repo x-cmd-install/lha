@@ -1,51 +1,8 @@
-- repo: gobolinux
-  srcname: LHA
-  visiblename: LHA
-  version: "1.17"
-  origversion: null
-  status: incorrect
-  summary: Pack Program
-  licenses:
-    - distributable, Other License(s), see package
-- repo: haikuports_master
-  srcname: app-arch/lha
-  visiblename: app-arch/lha
-  version: 1.14i.ac20211125
-  origversion: null
-  status: outdated
-  categories:
-    - app-arch
-- repo: hpux_11_31
-  subrepo: hppa_32
+- repo: pld
   srcname: lha
-  binname: lha
   visiblename: lha
   version: 1.14i
-  origversion: null
-  status: newest
-- repo: hpux_11_31
-  subrepo: hppa_32
-  srcname: lha
-  binname: lha
-  visiblename: lha
-  version: 114i
-  origversion: null
-  status: incorrect
-- repo: hpux_11_31
-  subrepo: ia64_32
-  srcname: lha
-  binname: lha
-  visiblename: lha
-  version: 114i
-  origversion: null
-  status: incorrect
-- repo: hpux_11_31
-  subrepo: ia64_64
-  srcname: lha
-  binname: lha
-  visiblename: lha
-  version: 1.14i
-  origversion: null
+  origversion: 1.14i-19
   status: newest
 - repo: aix_osp
   srcname: lha
@@ -53,6 +10,45 @@
   version: 1.14i
   origversion: 1.14i-1
   status: newest
+- repo: raspbian_oldstable
+  subrepo: non-free
+  srcname: lha
+  binnames:
+    - lha
+  visiblename: lha
+  version: 1.14i
+  origversion: 1.14i-10.4
+  status: newest
+  maintainers:
+    - gotom@debian.org
+  categories:
+    - non-free/utils
+- repo: raspbian_stable
+  subrepo: non-free
+  srcname: lha
+  binnames:
+    - lha
+  visiblename: lha
+  version: 1.14i
+  origversion: 1.14i-10.4
+  status: newest
+  maintainers:
+    - gotom@debian.org
+  categories:
+    - non-free/utils
+- repo: raspbian_testing
+  subrepo: non-free
+  srcname: lha
+  binnames:
+    - lha
+  visiblename: lha
+  version: 1.14i
+  origversion: 1.14i-10.4
+  status: newest
+  maintainers:
+    - gotom@debian.org
+  categories:
+    - non-free/utils
 - repo: alpine_3_18
   subrepo: community
   srcname: lha
@@ -92,6 +88,17 @@
     - rnalrd@alpinelinux.org
   licenses:
     - custom
+- repo: nix_stable_24_11
+  srcname: lha
+  visiblename: lha-unstable
+  version: "2021-01-07"
+  origversion: null
+  status: incorrect
+  summary: LHa is an archiver and compressor using the LZSS and Huffman encoding compression algorithms
+  maintainers:
+    - s.vanderburg@tudelft.nl
+  licenses:
+    - Unfree
 - repo: alpine_3_19
   subrepo: community
   srcname: lha
@@ -196,15 +203,6 @@
     - rnalrd@alpinelinux.org
   licenses:
     - custom
-- repo: chromebrew
-  srcname: lha
-  visiblename: lha
-  version: 86094cb
-  origversion: null
-  status: incorrect
-  summary: LHa for UNIX is a console-based utility that uncompresses and compresses .lha packages.
-  licenses:
-    - lha
 - repo: alpine_3_23
   subrepo: community
   srcname: lha
@@ -358,15 +356,15 @@
   version: "1.14"
   origversion: null
   status: outdated
-- repo: pclinuxos
+- repo: chromebrew
   srcname: lha
   visiblename: lha
-  version: 1.14i
-  origversion: 1.14i-15pclos2013
-  status: newest
-  summary: An archiving and compression utility for LHarc format archives.
-  categories:
-    - Archiving/Compression
+  version: 86094cb
+  origversion: null
+  status: incorrect
+  summary: LHa for UNIX is a console-based utility that uncompresses and compresses .lha packages.
+  licenses:
+    - lha
 - repo: freebsd
   srcname: archivers/lha
   binname: lha
@@ -379,6 +377,18 @@
     - dinoex@freebsd.org
   categories:
     - archivers
+- repo: nix_stable_25_05
+  srcname: lha
+  visiblename: lha
+  version: 1.14i-unstable-2024-11-27
+  origversion: null
+  status: untrusted
+  summary: LHa is an archiver and compressor using the LZSS and Huffman encoding compression algorithms
+  maintainers:
+    - s.vanderburg@tudelft.nl
+    - me@momee.mt
+  licenses:
+    - Unfree
 - repo: gentoo
   srcname: app-arch/lha
   visiblename: app-arch/lha
@@ -405,6 +415,55 @@
     - lha
   categories:
     - app-arch
+- repo: gobolinux
+  srcname: LHA
+  visiblename: LHA
+  version: "1.17"
+  origversion: null
+  status: incorrect
+  summary: Pack Program
+  licenses:
+    - distributable, Other License(s), see package
+- repo: haikuports_master
+  srcname: app-arch/lha
+  visiblename: app-arch/lha
+  version: 1.14i.ac20211125
+  origversion: null
+  status: outdated
+  categories:
+    - app-arch
+- repo: hpux_11_31
+  subrepo: hppa_32
+  srcname: lha
+  binname: lha
+  visiblename: lha
+  version: 1.14i
+  origversion: null
+  status: newest
+- repo: hpux_11_31
+  subrepo: hppa_32
+  srcname: lha
+  binname: lha
+  visiblename: lha
+  version: 114i
+  origversion: null
+  status: incorrect
+- repo: hpux_11_31
+  subrepo: ia64_32
+  srcname: lha
+  binname: lha
+  visiblename: lha
+  version: 114i
+  origversion: null
+  status: incorrect
+- repo: hpux_11_31
+  subrepo: ia64_64
+  srcname: lha
+  binname: lha
+  visiblename: lha
+  version: 1.14i
+  origversion: null
+  status: newest
 - repo: liguros_stable
   srcname: app-arch/lha
   visiblename: app-arch/lha
@@ -495,29 +554,6 @@
   summary: LHa is an archiver and compressor using the LZSS and Huffman encoding compression algorithms
   maintainers:
     - s.vanderburg@tudelft.nl
-  licenses:
-    - Unfree
-- repo: nix_stable_24_11
-  srcname: lha
-  visiblename: lha-unstable
-  version: "2021-01-07"
-  origversion: null
-  status: incorrect
-  summary: LHa is an archiver and compressor using the LZSS and Huffman encoding compression algorithms
-  maintainers:
-    - s.vanderburg@tudelft.nl
-  licenses:
-    - Unfree
-- repo: nix_stable_25_05
-  srcname: lha
-  visiblename: lha
-  version: 1.14i-unstable-2024-11-27
-  origversion: null
-  status: untrusted
-  summary: LHa is an archiver and compressor using the LZSS and Huffman encoding compression algorithms
-  maintainers:
-    - s.vanderburg@tudelft.nl
-    - me@momee.mt
   licenses:
     - Unfree
 - repo: nix_stable_25_11
@@ -664,13 +700,22 @@
     - lha-debugsource
   visiblename: lha
   version: 1.14.1~git.20260723
-  origversion: 1.14.1~git.20260723-1.1
+  origversion: 1.14.1~git.20260723-1.2
   status: outdated
   summary: Pack Program
   licenses:
     - SUSE-Public-Domain
   categories:
     - Unspecified
+- repo: pclinuxos
+  srcname: lha
+  visiblename: lha
+  version: 1.14i
+  origversion: 1.14i-15pclos2013
+  status: newest
+  summary: An archiving and compression utility for LHarc format archives.
+  categories:
+    - Archiving/Compression
 - repo: pkgsrc_2026_2
   srcname: archivers/lha
   binname: lha
@@ -707,51 +752,6 @@
     - pkgsrc-users@netbsd.org
   categories:
     - archivers
-- repo: pld
-  srcname: lha
-  visiblename: lha
-  version: 1.14i
-  origversion: 1.14i-19
-  status: newest
-- repo: raspbian_oldstable
-  subrepo: non-free
-  srcname: lha
-  binnames:
-    - lha
-  visiblename: lha
-  version: 1.14i
-  origversion: 1.14i-10.4
-  status: newest
-  maintainers:
-    - gotom@debian.org
-  categories:
-    - non-free/utils
-- repo: raspbian_stable
-  subrepo: non-free
-  srcname: lha
-  binnames:
-    - lha
-  visiblename: lha
-  version: 1.14i
-  origversion: 1.14i-10.4
-  status: newest
-  maintainers:
-    - gotom@debian.org
-  categories:
-    - non-free/utils
-- repo: raspbian_testing
-  subrepo: non-free
-  srcname: lha
-  binnames:
-    - lha
-  visiblename: lha
-  version: 1.14i
-  origversion: 1.14i-10.4
-  status: newest
-  maintainers:
-    - gotom@debian.org
-  categories:
-    - non-free/utils
 - repo: rosa_2019_1
   subrepo: contrib/release
   srcname: lha
