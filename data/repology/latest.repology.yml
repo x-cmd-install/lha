@@ -1,3 +1,12 @@
+- repo: chromebrew
+  srcname: lha
+  visiblename: lha
+  version: 86094cb
+  origversion: null
+  status: incorrect
+  summary: LHa for UNIX is a console-based utility that uncompresses and compresses .lha packages.
+  licenses:
+    - lha
 - repo: pclinuxos
   srcname: lha
   visiblename: lha
@@ -26,6 +35,18 @@
     - rnalrd@alpinelinux.org
   licenses:
     - custom
+- repo: pkgsrc_2026_2
+  srcname: archivers/lha
+  binname: lha
+  visiblename: archivers/lha
+  version: 114.9.20211125
+  origversion: 114.9.20211125nb1
+  status: incorrect
+  summary: Archive files using LZW compression (.lzh, .lha files)
+  maintainers:
+    - pkgsrc-users@netbsd.org
+  categories:
+    - archivers
 - repo: alpine_3_18
   subrepo: community
   srcname: lha
@@ -156,6 +177,18 @@
     - rnalrd@alpinelinux.org
   licenses:
     - custom
+- repo: pkgsrc_2026_3
+  srcname: archivers/lha
+  binname: lha
+  visiblename: archivers/lha
+  version: 114.9.20211125
+  origversion: 114.9.20211125nb1
+  status: incorrect
+  summary: Archive files using LZW compression (.lzh, .lha files)
+  maintainers:
+    - pkgsrc-users@netbsd.org
+  categories:
+    - archivers
 - repo: alpine_3_23
   subrepo: community
   srcname: lha
@@ -309,27 +342,6 @@
   version: "1.14"
   origversion: null
   status: outdated
-- repo: chromebrew
-  srcname: lha
-  visiblename: lha
-  version: 86094cb
-  origversion: null
-  status: incorrect
-  summary: LHa for UNIX is a console-based utility that uncompresses and compresses .lha packages.
-  licenses:
-    - lha
-- repo: pkgsrc_2026_2
-  srcname: archivers/lha
-  binname: lha
-  visiblename: archivers/lha
-  version: 114.9.20211125
-  origversion: 114.9.20211125nb1
-  status: incorrect
-  summary: Archive files using LZW compression (.lzh, .lha files)
-  maintainers:
-    - pkgsrc-users@netbsd.org
-  categories:
-    - archivers
 - repo: freebsd
   srcname: archivers/lha
   binname: lha
@@ -683,18 +695,6 @@
     - SUSE-Public-Domain
   categories:
     - Unspecified
-- repo: pkgsrc_2026_3
-  srcname: archivers/lha
-  binname: lha
-  visiblename: archivers/lha
-  version: 114.9.20211125
-  origversion: 114.9.20211125nb1
-  status: incorrect
-  summary: Archive files using LZW compression (.lzh, .lha files)
-  maintainers:
-    - pkgsrc-users@netbsd.org
-  categories:
-    - archivers
 - repo: pkgsrc_current
   srcname: archivers/lha
   binname: lha
